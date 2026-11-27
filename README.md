@@ -1,6 +1,6 @@
 # 🪶 Avinaba Mazumdar
 
-<h3>Full-Stack & AI Systems Engineer (4+ YOE)</h3>
+<h3>Full-Stack & AI Product Engineer (4+ YOE)</h3>
 <h3>Shipping TypeScript, React/Next.js, Python/FastAPI & Agentic AI Systems.</h3>
 
 <br/>
@@ -12,9 +12,8 @@
 
 ---
 
-<br/>
 
-### 📊 Analytics
+<strong> 📊 Analytics </strong>
 
 <h3 align="left">
   <img src="https://komarev.com/ghpvc/?username=Avinaba-Mazumdar&label=Profile%20Views&color=0e76a8&style=flat-block" alt="Visitor Count" />
@@ -25,10 +24,8 @@
 
 ---
 
-<br/>
 
-### 🚀 Featured
-
+<strong> 🚀 Featured </strong>
 <p align="center">
   <a href="https://craftkreate.com" target="_blank" rel="noopener noreferrer">
     <picture>
@@ -66,9 +63,11 @@
 
 ---
 
-<br/>
 
-### 🛠️ Ecosystem
+<details>
+<summary><strong>🛠️ Ecosystem</strong></summary>
+
+<br/>
 
 <table>
   <tbody>
@@ -197,3 +196,5 @@
     </tr>
   </tbody>
 </table>
+
+</details>
